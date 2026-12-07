@@ -1,0 +1,38 @@
+[
+  {
+    "month": "2026-10",
+    "year": 2026,
+    "month_num": 10,
+    "date_start": "2026-10-01",
+    "date_stop": "2026-10-31",
+    "spend": 369.05,
+    "link_clicks": 785,
+    "cpc": 0.47,
+    "ctr": 4.366,
+    "impressions": 17979,
+    "cpm": 20.53,
+    "revenue": 0.0,
+    "roas": 0.0,
+    "purchases": 0,
+    "cost_per_purchase": 0.0,
+    "conversion_rate": 0.0
+  },
+  {
+    "month": "2026-11",
+    "year": 2026,
+    "month_num": 11,
+    "date_start": "2026-11-01",
+    "date_stop": "2026-11-30",
+    "spend": 4763.34,
+    "link_clicks": 4649,
+    "cpc": 1.025,
+    "ctr": 2.519,
+    "impressions": 184539,
+    "cpm": 25.81,
+    "revenue": 1416.23,
+    "roas": 0.297,
+    "purchases": 20,
+    "cost_per_purchase": 238.17,
+    "conversion_rate": 0.43
+  }
+]
