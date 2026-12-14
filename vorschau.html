@@ -559,6 +559,9 @@
   }
   var AMPEL_RGB = { gut: "173,209,177", mittel: "246,226,160", aus: "232,175,170" };
   function targetStyle(m, v){
+    // Kosten pro Kauf 0 = kein Kauf, nicht „bester Wert“: neutral statt grün
+    var t0 = targetFor(m);
+    if (t0 && t0.better === "down" && !v) return ' style="background-color:transparent;color:var(--ink-muted);"';
     var k = ampelKlasse(m, v);
     return k ? ' style="background-color:rgb(' + AMPEL_RGB[k] + ');color:#000000;font-weight:700;"' : "";
   }
