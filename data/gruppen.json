@@ -1,0 +1,192 @@
+{
+  "von": "2026-11-16",
+  "bis": "2026-12-13",
+  "gruppen": {
+    "Format": [
+      {
+        "name": "Bild",
+        "spend": 1372.3,
+        "purchases": 7,
+        "revenue": 321.41,
+        "anzeigen": 27,
+        "cpa": 196.04,
+        "roas": 0.234
+      },
+      {
+        "name": "Video",
+        "spend": 1334.35,
+        "purchases": 6,
+        "revenue": 791.14,
+        "anzeigen": 13,
+        "cpa": 222.39,
+        "roas": 0.593
+      }
+    ],
+    "Machart": [
+      {
+        "name": "Angebot",
+        "spend": 56.9,
+        "purchases": 2,
+        "revenue": 43.38,
+        "anzeigen": 2,
+        "cpa": 28.45,
+        "roas": 0.762
+      },
+      {
+        "name": "UGC",
+        "spend": 961.06,
+        "purchases": 5,
+        "revenue": 709.54,
+        "anzeigen": 10,
+        "cpa": 192.21,
+        "roas": 0.738
+      },
+      {
+        "name": "Problem Solution",
+        "spend": 195.17,
+        "purchases": 1,
+        "revenue": 61.39,
+        "anzeigen": 6,
+        "cpa": 195.17,
+        "roas": 0.315
+      },
+      {
+        "name": "USP",
+        "spend": 862.73,
+        "purchases": 4,
+        "revenue": 216.64,
+        "anzeigen": 9,
+        "cpa": 215.68,
+        "roas": 0.251
+      },
+      {
+        "name": "Text Overlay",
+        "spend": 368.21,
+        "purchases": 1,
+        "revenue": 81.6,
+        "anzeigen": 2,
+        "cpa": 368.21,
+        "roas": 0.222
+      },
+      {
+        "name": "Bold Claim",
+        "spend": 190.8,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 6,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Testimonial",
+        "spend": 66.7,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 4,
+        "cpa": null,
+        "roas": 0.0
+      }
+    ],
+    "Kaufgrund": [
+      {
+        "name": "Hygiene",
+        "spend": 28.96,
+        "purchases": 1,
+        "revenue": 31.44,
+        "anzeigen": 3,
+        "cpa": 28.96,
+        "roas": 1.086
+      },
+      {
+        "name": "Black Friday",
+        "spend": 258.47,
+        "purchases": 5,
+        "revenue": 718.02,
+        "anzeigen": 6,
+        "cpa": 51.69,
+        "roas": 2.778
+      },
+      {
+        "name": "Nässeschutz",
+        "spend": 111.36,
+        "purchases": 1,
+        "revenue": 61.39,
+        "anzeigen": 3,
+        "cpa": 111.36,
+        "roas": 0.551
+      },
+      {
+        "name": "Nicht Platt",
+        "spend": 558.88,
+        "purchases": 3,
+        "revenue": 185.2,
+        "anzeigen": 1,
+        "cpa": 186.29,
+        "roas": 0.331
+      },
+      {
+        "name": "Eigene Haerte",
+        "spend": 701.43,
+        "purchases": 2,
+        "revenue": 110.6,
+        "anzeigen": 7,
+        "cpa": 350.71,
+        "roas": 0.158
+      },
+      {
+        "name": "Preis",
+        "spend": 421.49,
+        "purchases": 1,
+        "revenue": 5.9,
+        "anzeigen": 4,
+        "cpa": 421.49,
+        "roas": 0.014
+      },
+      {
+        "name": "Verspannt",
+        "spend": 176.5,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Geraeuscharm",
+        "spend": 142.47,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 3,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Matratze Wie Neu",
+        "spend": 135.18,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 3,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Lebensdauer",
+        "spend": 104.68,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": null,
+        "roas": 0.0
+      },
+      {
+        "name": "Materialvertrauen",
+        "spend": 45.02,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 3,
+        "cpa": null,
+        "roas": 0.0
+      }
+    ]
+  }
+}
