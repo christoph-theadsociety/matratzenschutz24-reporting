@@ -1,141 +1,78 @@
 {
-  "von": "2026-11-23",
-  "bis": "2026-12-20",
+  "von": "2026-11-30",
+  "bis": "2026-12-27",
   "gruppen": {
     "Format": [
       {
-        "name": "Bild",
-        "spend": 768.14,
-        "purchases": 6,
-        "revenue": 289.97,
-        "anzeigen": 13,
-        "cpa": 128.02,
-        "roas": 0.377
+        "name": "Video",
+        "spend": 374.56,
+        "purchases": 3,
+        "revenue": 256.17,
+        "anzeigen": 5,
+        "cpa": 124.85,
+        "roas": 0.684
       },
       {
-        "name": "Video",
-        "spend": 928.66,
-        "purchases": 4,
-        "revenue": 680.54,
-        "anzeigen": 11,
-        "cpa": 232.16,
-        "roas": 0.733
+        "name": "Bild",
+        "spend": 586.84,
+        "purchases": 2,
+        "revenue": 150.42,
+        "anzeigen": 6,
+        "cpa": 293.42,
+        "roas": 0.256
       }
     ],
     "Machart": [
       {
-        "name": "Angebot",
-        "spend": 56.9,
-        "purchases": 2,
-        "revenue": 43.38,
-        "anzeigen": 2,
-        "cpa": 28.45,
-        "roas": 0.762
-      },
-      {
-        "name": "Problem Solution",
-        "spend": 66.52,
-        "purchases": 1,
-        "revenue": 61.39,
-        "anzeigen": 3,
-        "cpa": 66.52,
-        "roas": 0.923
-      },
-      {
         "name": "UGC",
-        "spend": 738.79,
-        "purchases": 4,
-        "revenue": 680.54,
-        "anzeigen": 9,
-        "cpa": 184.7,
-        "roas": 0.921
+        "spend": 374.56,
+        "purchases": 3,
+        "revenue": 256.17,
+        "anzeigen": 5,
+        "cpa": 124.85,
+        "roas": 0.684
       },
       {
         "name": "USP",
-        "spend": 587.34,
-        "purchases": 3,
-        "revenue": 185.2,
-        "anzeigen": 4,
-        "cpa": 195.78,
-        "roas": 0.315
-      },
-      {
-        "name": "Text Overlay",
-        "spend": 189.87,
-        "purchases": 0,
-        "revenue": 0.0,
+        "spend": 542.41,
+        "purchases": 2,
+        "revenue": 150.42,
         "anzeigen": 2,
-        "cpa": null,
-        "roas": 0.0
-      },
-      {
-        "name": "Testimonial",
-        "spend": 46.67,
-        "purchases": 0,
-        "revenue": 0.0,
-        "anzeigen": 2,
-        "cpa": null,
-        "roas": 0.0
+        "cpa": 271.21,
+        "roas": 0.277
       }
     ],
     "Kaufgrund": [
       {
         "name": "Black Friday",
-        "spend": 258.47,
-        "purchases": 5,
-        "revenue": 718.02,
-        "anzeigen": 6,
-        "cpa": 51.69,
-        "roas": 2.778
-      },
-      {
-        "name": "Nässeschutz",
-        "spend": 53.42,
+        "spend": 43.85,
         "purchases": 1,
-        "revenue": 61.39,
-        "anzeigen": 3,
-        "cpa": 53.42,
-        "roas": 1.149
-      },
-      {
-        "name": "Nicht Platt",
-        "spend": 547.11,
-        "purchases": 3,
-        "revenue": 185.2,
-        "anzeigen": 1,
-        "cpa": 182.37,
-        "roas": 0.339
-      },
-      {
-        "name": "Preis",
-        "spend": 223.1,
-        "purchases": 1,
-        "revenue": 5.9,
+        "revenue": 51.09,
         "anzeigen": 4,
-        "cpa": 223.1,
-        "roas": 0.026
+        "cpa": 43.85,
+        "roas": 1.165
       },
       {
         "name": "Eigene Haerte",
-        "spend": 470.67,
-        "purchases": 0,
-        "revenue": 0.0,
-        "anzeigen": 6,
-        "cpa": null,
-        "roas": 0.0
+        "spend": 272.98,
+        "purchases": 2,
+        "revenue": 205.08,
+        "anzeigen": 3,
+        "cpa": 136.49,
+        "roas": 0.751
+      },
+      {
+        "name": "Nicht Platt",
+        "spend": 526.96,
+        "purchases": 2,
+        "revenue": 150.42,
+        "anzeigen": 1,
+        "cpa": 263.48,
+        "roas": 0.285
       },
       {
         "name": "Verspannt",
-        "spend": 93.04,
-        "purchases": 0,
-        "revenue": 0.0,
-        "anzeigen": 2,
-        "cpa": null,
-        "roas": 0.0
-      },
-      {
-        "name": "Lebensdauer",
-        "spend": 50.99,
+        "spend": 90.57,
         "purchases": 0,
         "revenue": 0.0,
         "anzeigen": 2,
